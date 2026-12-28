@@ -1,1 +1,0 @@
-# fabric-pilling-image-dataset
